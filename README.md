@@ -110,9 +110,6 @@
 ### 📁 그 외
 
 - 📚 **[FRONT-END](https://github.com/Hyung-98/FRONT-END)**: 프론트엔드 학습 블로그 ([사이트](https://front-end-eight-blush.vercel.app)) · `Next.js` `Supabase` `styled-components`
-- 🌤 **[WeatherChart](https://github.com/Hyung-98/WeatherChart)**: 도시별 날씨 차트 · `Next.js` `Recharts` `Zustand`
-- ✅ **[TodoList](https://github.com/Hyung-98/TodoList)**: 드래그 앤 드롭 할 일 앱 · `Next.js` `Zustand` `react-dnd`
-
 ---
 
 <div align="center">
