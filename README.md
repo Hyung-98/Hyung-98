@@ -17,7 +17,7 @@
 - 📱 React Native로 Android 앱 개발부터 GSAP 인터랙티브 웹사이트까지 폭넓게 경험했습니다
 - ⚡ 단순히 화면을 그리는 것을 넘어, **성능 최적화**와 **컴포넌트 설계**를 함께 고민합니다
 - 🤖 Cursor, ChatGPT 등 AI 도구를 생산성 도구로 활용하되, 생성된 코드의 동작과 설계는 직접 검증합니다
-- 📚 현재 **React Query, Docker, AI**를 학습 중이며, 실무에서 사용해 온 **TypeScript**의 활용 폭을 넓히고 있습니다
+- 📚 현재 **Docker, AI**를 학습 중이며, 실무에서 사용해 온 **TypeScript**의 활용 폭을 넓히고 있습니다
 
 ---
 
@@ -36,6 +36,17 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1daabb?style=flat-square&logo=tailwind-css&logoColor=white)
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=flat-square&logo=styled-components&logoColor=ffd35b)
+
+**상태 관리 & 백엔드**
+
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+**테스트 & 문서화**
+
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
 
 **애니메이션 & 인터랙션**
 
@@ -69,32 +80,38 @@
 
 ## 🚀 Personal Projects
 
+### 🎨 [finance-design-system](https://github.com/Hyung-98/finance-design-system)
+> 금융 서비스 UI를 위한 React 디자인 시스템 — **[문서](https://finance-design-system.vercel.app)** · **[npm](https://www.npmjs.com/package/finance-design-system)**
+
+- 금액 입력, 숫자 키패드, 간편 비밀번호 등 금융 특화 컴포넌트를 포함한 30여 종 제공
+- 키보드 탐색·ARIA·색 대비를 axe와 Playwright로 CI에서 검사
+- `Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `tsup` `Vitest`
+
+---
+
 ### 🤖 [ChatbotSocket](https://github.com/Hyung-98/ChatbotSocket)
-> Claude API + Gemini API 기반 AI 개인 비서 챗봇 — **[AI챗봇](https://chatbotsocket-production.up.railway.app)**
+> Gemini API 기반 AI 개인 비서 챗봇 — **[데모 (가입 없이 체험)](https://chatbot-socket.vercel.app)**
 
-- SSE(Server-Sent Events)로 실시간 스트리밍 응답 구현
-- 대화 세션 관리, 시스템 프롬프트 커스터마이징 기능
-- GKE(Google Kubernetes Engine) + GitHub Actions CI/CD 파이프라인 구축
-- `Next.js 14` `TypeScript` `Tailwind CSS` `Prisma` `PostgreSQL` `Docker` `GKE`
-
----
-
-### 📝 [Dashboard](https://github.com/Hyung-98/Dashboard)
-> 한국투자증권 API를 활용한 개인자산관리 대시보드 - **[자산관리대시보드](https://dashboard-4xz.pages.dev/)**
-
-- `Next.js` `TypeScript`
+- SSE(Server-Sent Events) 스트리밍, 503 자동 재시도, 실패한 질문 복원
+- 게스트·계정별 사용량 제한, 첫 토큰 지연과 비용을 보는 운영 대시보드
+- `Next.js 14` `TypeScript` `Prisma` `PostgreSQL` `Playwright` `GitHub Actions`
 
 ---
 
-### ✅ [TodoList](https://github.com/Hyung-98/TodoList)
-> Next.js + Zustand로 만든 할 일 관리 앱
+### 📊 [Dashboard](https://github.com/Hyung-98/Dashboard)
+> 지출·예산·자산·주식 통합 관리 대시보드 — **[서비스](https://mymoneyboard.app)**
 
-- `Next.js` `TypeScript` `Zustand` `Tailwind CSS`
+- 한국투자증권 API로 국내·미국 시세 연동, 목표 비중 리밸런싱 차트
+- 필터와 URL 동기화, Storybook으로 공통 UI 문서화
+- `React 18` `Vite` `TypeScript` `TanStack Query` `Supabase` `ECharts`
 
 ---
 
-### 📚 [FRONT-END](https://github.com/Hyung-98/FRONT-END)
-> 프론트엔드 학습 내용을 정리한 문서 레포지토리
+### 📁 그 외
+
+- 📚 **[FRONT-END](https://github.com/Hyung-98/FRONT-END)**: 프론트엔드 학습 블로그 ([사이트](https://front-end-eight-blush.vercel.app)) · `Next.js` `Supabase` `styled-components`
+- 🌤 **[WeatherChart](https://github.com/Hyung-98/WeatherChart)**: 도시별 날씨 차트 · `Next.js` `Recharts` `Zustand`
+- ✅ **[TodoList](https://github.com/Hyung-98/TodoList)**: 드래그 앤 드롭 할 일 앱 · `Next.js` `Zustand` `react-dnd`
 
 ---
 
