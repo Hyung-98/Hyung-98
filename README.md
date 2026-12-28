@@ -93,13 +93,8 @@
 
 ---
 
-### 🌤 [WeatherChart](https://github.com/Hyung-98/WeatherChart)
-> 날씨 데이터 시각화 앱
-
----
-
 ### 📚 [FRONT-END](https://github.com/Hyung-98/FRONT-END)
-> 프론트엔드 학습 내용 및 실무 경험을 정리한 문서 레포지토리
+> 프론트엔드 학습 내용을 정리한 문서 레포지토리
 
 ---
 
