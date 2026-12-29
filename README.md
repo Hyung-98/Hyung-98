@@ -78,7 +78,7 @@
 
 ## 🚀 Personal Projects
 
-### 📰 [ai-news-ko](https://github.com/Hyung-98/ai-news-ko)
+### 📰 [local-llm-news-digest](https://github.com/Hyung-98/local-llm-news-digest)
 > 해외 AI 뉴스를 한국어 3줄로 요약하는 개인용 앱 - **[]
 
 - 매체 9곳을 매일 자동 수집하고, 로컬 LLM으로 분류·요약
