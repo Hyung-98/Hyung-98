@@ -78,6 +78,14 @@
 
 ---
 
+## 📰 ai-news-ko: 해외 AI 뉴스를 한국어 3줄로 요약하는 개인용 앱
+
+- 매체 9곳을 매일 자동 수집하고, 로컬 LLM으로 분류·요약
+- Expo TypeScript Supabase Ollama Vitest
+
+---
+---
+
 ## 🚀 Personal Projects
 
 ### 🎨 [finance-design-system](https://github.com/Hyung-98/finance-design-system)
