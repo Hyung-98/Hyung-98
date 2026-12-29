@@ -76,7 +76,7 @@
 | 2024.10 ~ 2025.03 | **노비타 운영** | 신규 상품 애니메이션 구현, CSS 최적화 및 크로스브라우저 이슈 해결 | HTML, CSS, JS |
 | 2022 ~ 2024 | **랑콤, 이니스프리, 마크로젠 등 브랜드 사이트 유지보수** | 다수 브랜드 사이트의 유지보수 및 기능 개선 담당 | - |
 
----
+## 🚀 Personal Projects
 
 ## 📰 ai-news-ko: 해외 AI 뉴스를 한국어 3줄로 요약하는 개인용 앱
 
@@ -84,9 +84,6 @@
 - Expo TypeScript Supabase Ollama Vitest
 
 ---
----
-
-## 🚀 Personal Projects
 
 ### 🎨 [finance-design-system](https://github.com/Hyung-98/finance-design-system)
 > 금융 서비스 UI를 위한 React 디자인 시스템 — **[문서](https://finance-design-system.vercel.app)** · **[npm](https://www.npmjs.com/package/finance-design-system)**
